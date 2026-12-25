@@ -1,0 +1,10 @@
+.venv/
+.env
+.env.local
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+# Не игнорируйте .ipynb: для сдачи нужны сохранённые outputs.
+
+ТЗ_Дело_о_пропавшем_кубке.pdf
+ТЗ_Дело_о_пропавшем_кубке.docx

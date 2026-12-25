@@ -1,0 +1,6 @@
+# Данные дела сверяются по SHA-256: не меняйте окончания строк
+*.jsonl -text
+*.json -text
+*.npz binary
+*.pdf binary
+*.png binary
