@@ -1,0 +1,45 @@
+{
+  "schema_version": "2.0",
+  "corpus_id": "port_addendum",
+  "snapshot_at": "2030-04-19T12:00:00+05:00",
+  "fictional": true,
+  "language": "ru",
+  "document_count": 6,
+  "fragment_count": 26,
+  "word_count_whitespace": 535,
+  "chat_document_count": 0,
+  "chat_message_count": 0,
+  "corpus_sha256": "f847f0da7f4ec89bdf7440a97ee2c24115e3d9357ac73b12cb1853491e30419e",
+  "documents": [
+    {
+      "doc_id": "D026",
+      "file": "documents/D026.md",
+      "sha256": "2c2d00066e53ec01ccc5cec80872872dd1266805e4c8eee52a06319b944e6cce"
+    },
+    {
+      "doc_id": "D028",
+      "file": "documents/D028.md",
+      "sha256": "1d1eb2fcc9572cab070f1851952275739ef0fd87e497b79998e9750b7d8d42d3"
+    },
+    {
+      "doc_id": "D039",
+      "file": "documents/D039.md",
+      "sha256": "cdddfd22ade1609cf6b6cc8825daab73bedcfb7d3b7bb727433550219366efa2"
+    },
+    {
+      "doc_id": "D062",
+      "file": "documents/D062.md",
+      "sha256": "3473ff0e1c6476a0b39b60a1a91aaf17da657d989f10ef87363da99e54b1fd7f"
+    },
+    {
+      "doc_id": "D079",
+      "file": "documents/D079.md",
+      "sha256": "d57cd9f35ea104ae5bfd72493d58b61e648f1e1362ede00a9aef3c9530037ff9"
+    },
+    {
+      "doc_id": "D097",
+      "file": "documents/D097.md",
+      "sha256": "b26211a43e40a274e4d31332017a816bb5c4cded7d064f89c1b3777f9ed28f23"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "doc_id": "D030",
+  "recorded_at": "2030-04-18T21:00:00+05:00",
+  "rows": [
+    {
+      "fragment_id": "P010",
+      "time": "14:20",
+      "code": "K-3",
+      "person": "Зоя Климова"
+    },
+    {
+      "fragment_id": "P011",
+      "time": "15:18",
+      "code": "K-2",
+      "person": "Юрий Агеев"
+    },
+    {
+      "fragment_id": "P012",
+      "time": "15:56",
+      "code": "K-2",
+      "person": "Артём Мельников"
+    },
+    {
+      "fragment_id": "P013",
+      "time": "15:57",
+      "code": "K-1",
+      "person": "Павел Смирнов"
+    },
+    {
+      "fragment_id": "P014",
+      "time": "16:24",
+      "code": "K-2",
+      "person": "Ника Соколова"
+    }
+  ]
+}
